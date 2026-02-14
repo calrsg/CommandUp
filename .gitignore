@@ -1,0 +1,5 @@
+config.json
+credentials.json
+requirements.txt
+.vscode/settings.json
+*cpython-313.pyc
